@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SeaScholar Exam Study - Privacy Policy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #1a365d;
+            --secondary-color: #2d6bc9;
+            --accent-color: #0ea5e9;
+            --light-color: #f8fafc;
+            --gray-color: #64748b;
+            --dark-color: #0f172a;
+            --border-color: #e2e8f0;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--dark-color);
+            background-color: var(--light-color);
+            font-weight: 300;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--shadow);
+        }
+        
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+        
+        .logo i {
+            color: var(--accent-color);
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
+        }
+        
+        .logo-subtext {
+            font-size: 0.75rem;
+            opacity: 0.8;
+            font-weight: 400;
+        }
+        
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 4rem 0;
+            text-align: center;
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            border-radius: 12px;
+            margin-bottom: 3rem;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+        
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            color: var(--gray-color);
+        }
+        
+        .last-updated {
+            display: inline-block;
+            background-color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            color: var(--gray-color);
+            box-shadow: var(--shadow);
+        }
+        
+        /* Content Sections */
+        .content-section {
+            margin-bottom: 4rem;
+        }
+        
+        .section-title {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+            padding-bottom: 0.75rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        .subsection-title {
+            font-size: 1.5rem;
+            font-weight: 500;
+            margin: 2rem 0 1rem;
+            color: var(--secondary-color);
+        }
+        
+        .subsection-subtitle {
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin: 1.5rem 0 0.75rem;
+            color: var(--dark-color);
+        }
+        
+        p {
+            margin-bottom: 1rem;
+            color: var(--gray-color);
+        }
+        
+        ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+            color: var(--gray-color);
+        }
+        
+        /* Highlight Box */
+        .highlight-box {
+            background-color: white;
+            border-left: 4px solid var(--accent-color);
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 0 8px 8px 0;
+            box-shadow: var(--shadow);
+        }
+        
+        .highlight-box h3 {
+            color: var(--primary-color);
+            margin-bottom: 0.75rem;
+            font-size: 1.2rem;
+        }
+        
+        /* Links */
+        a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        a:hover {
+            color: var(--accent-color);
+            text-decoration: underline;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 3rem 0 1.5rem;
+            margin-top: 4rem;
+        }
+        
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-section h3 {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: var(--accent-color);
+        }
+        
+        .footer-section p, .footer-section a {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+        
+        .footer-section a:hover {
+            color: white;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+        }
+        
+        .footer-tagline {
+            font-style: italic;
+            font-size: 1.1rem;
+            color: var(--accent-color);
+            margin-top: 1rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.25rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .section-title {
+                font-size: 1.75rem;
+            }
+            
+            .container {
+                padding: 1.5rem;
+            }
+            
+            .header-container {
+                padding: 0 1.5rem;
+            }
+        }
+        
+        /* Back to top button */
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background-color: var(--primary-color);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            opacity: 0;
+            visibility: hidden;
+        }
+        
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-compass"></i>
+                <div class="logo-text">
+                    SeaScholar
+                    <span class="logo-subtext">Exam Study</span>
+                </div>
+            </div>
+            <div class="last-updated">
+                <i class="far fa-calendar-alt"></i> Last Updated: 19 Jan 2026
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Privacy Policy</h1>
+            <p>Welcome to SeaScholar Exam Study. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our maritime exam preparation and career management application.</p>
+            <div class="last-updated">
+                <i class="fas fa-info-circle"></i> By installing, accessing, or using the App, you agree to the terms of this Privacy Policy.
+            </div>
+        </section>
+
+        <!-- Content Sections -->
+        <div class="content-section">
+            <h2 class="section-title">Information We Collect</h2>
+            
+            <h3 class="subsection-title">1.1 Personal Information</h3>
+            <p>We collect the following personal information when you use the App:</p>
+            <ul>
+                <li><strong>Registration Information:</strong> Full name, rank, date of birth, contact details, and email address when you create a profile.</li>
+                <li><strong>Professional Information:</strong> Maritime certificates, sea service records, onboard status, and career progression data.</li>
+                <li><strong>Study Data:</strong> Usage patterns, study preferences, and progress tracking.</li>
+            </ul>
+            
+            <h3 class="subsection-title">1.2 Usage Data</h3>
+            <p>We automatically collect certain information when you use the App:</p>
+            <ul>
+                <li><strong>Device Information:</strong> Device ID, device brand, model, operating system version.</li>
+                <li><strong>Usage Statistics:</strong> Features accessed, time spent in the App, frequency of use.</li>
+                <li><strong>Technical Data:</strong> Crash reports, performance data, error logs.</li>
+            </ul>
+            
+            <h3 class="subsection-title">1.3 Content You Provide</h3>
+            <ul>
+                <li><strong>Feedback and Suggestions:</strong> When you submit feedback or suggestions via our feedback system.</li>
+                <li><strong>User-Generated Content:</strong> Certificates, sea service records, and other data you input.</li>
+                <li><strong>Search Queries:</strong> Content you search within the App.</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2 class="section-title">How We Collect Information</h2>
+            
+            <h3 class="subsection-title">2.1 Direct Collection</h3>
+            <ul>
+                <li>Information you voluntarily provide during registration and profile setup.</li>
+                <li>Data you input when using features like certificate management, sea service tracking, and feedback submission.</li>
+            </ul>
+            
+            <h3 class="subsection-title">2.2 Automatic Collection</h3>
+            <ul>
+                <li>Through Firebase Analytics and Firebase Crashlytics for performance monitoring and crash reporting.</li>
+                <li>Through Google Sheets API when you submit feedback for app improvement.</li>
+                <li>Through device sensors and permissions you grant.</li>
+            </ul>
+            
+            <h3 class="subsection-title">2.3 Third-Party Services</h3>
+            <ul>
+                <li><strong>Firebase Services:</strong> We use Google Firebase for analytics, crash reporting, and performance monitoring.</li>
+                <li><strong>Google Sheets:</strong> For collecting and storing user feedback and suggestions.</li>
+                <li><strong>News APIs:</strong> For fetching live maritime news (only when you access the news feature).</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2 class="section-title">Purposes of Data Collection</h2>
+            
+            <h3 class="subsection-title">3.1 To Provide and Improve the App</h3>
+            <ul>
+                <li>Personalize your learning experience based on your profile and usage patterns.</li>
+                <li>Improve app functionality, features, and user interface.</li>
+                <li>Fix bugs, crashes, and performance issues.</li>
+                <li>Develop new features based on user feedback.</li>
+            </ul>
+            
+            <h3 class="subsection-title">3.2 For User Support and Communication</h3>
+            <ul>
+                <li>Respond to your feedback and suggestions.</li>
+                <li>Provide technical support and troubleshooting.</li>
+                <li>Send important updates about the App.</li>
+            </ul>
+            
+            <div class="highlight-box">
+                <h3>Data Collection for App Improvement</h3>
+                <p>We specifically collect feedback and usage data to improve SeaScholar. This data collection is essential for:</p>
+                <ul>
+                    <li>Enhancing user experience based on real feedback</li>
+                    <li>Prioritizing feature development</li>
+                    <li>Ensuring app stability and reliability</li>
+                    <li>Making data-driven decisions for app improvements</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2 class="section-title">Your Rights and Choices</h2>
+            
+            <h3 class="subsection-title">5.1 Access and Correction</h3>
+            <p>You can access and update your personal information through the App's profile section. You can correct inaccurate or incomplete information at any time.</p>
+            
+            <h3 class="subsection-title">5.2 Data Export and Deletion</h3>
+            <ul>
+                <li><strong>Export Data:</strong> Use the "Export All Data" feature in Settings to download your data.</li>
+                <li><strong>Delete Data:</strong> Uninstall the App to remove local data; contact us for cloud data deletion.</li>
+                <li><strong>Opt-Out:</strong> You can opt-out of data collection by adjusting app settings.</li>
+            </ul>
+            
+            <h3 class="subsection-title">5.3 Consent Withdrawal</h3>
+            <p>You can withdraw consent for specific data processing activities at any time. Certain features may become unavailable if you withdraw necessary consents.</p>
+        </div>
+
+        <div class="content-section">
+            <h2 class="section-title">Third-Party Services</h2>
+            
+            <ul>
+                <li><strong>Google Services:</strong> We use Firebase, Google Sheets, and Google Drive (optional backup).</li>
+                <li><strong>External Links:</strong> The App may contain links to external websites like maritime news sources.</li>
+                <li><strong>Third-Party Privacy Policies:</strong>
+                    <ul>
+                        <li><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></li>
+                        <li><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
+                        <li><a href="https://policies.google.com/terms" target="_blank">Google Sheets Terms</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="highlight-box">
+            <h3>Your Consent</h3>
+            <p>By using SeaScholar, you consent to:</p>
+            <ul>
+                <li>The collection and use of information as outlined in this Privacy Policy</li>
+                <li>The processing of your personal data for the purposes described</li>
+                <li>The transfer of your information to third-party services as specified</li>
+            </ul>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-envelope"></i> Email: <a href="mailto:sharmamaliha3@gmail.com">sharmamaliha3@gmail.com</a></p>
+                    <p>For data deletion requests or privacy concerns, please contact us with:</p>
+                    <ul>
+                        <li>Your device ID (found in App Settings)</li>
+                        <li>Your registered email address</li>
+                        <li>Specific request details</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Important Policies</h3>
+                    <p><i class="fas fa-child"></i> <strong>Children's Privacy:</strong> SeaScholar is not intended for children under 16 years of age.</p>
+                    <p><i class="fas fa-globe"></i> <strong>International Data Transfers:</strong> Your information may be transferred to computers located outside of your country.</p>
+                    <p><i class="fas fa-balance-scale"></i> <strong>Jurisdiction:</strong> This Privacy Policy is governed by the laws of India/Jammu.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Compliance</h3>
+                    <p>This Privacy Policy complies with Google Play Store requirements including:</p>
+                    <ul>
+                        <li>Clear disclosure of data collection practices</li>
+                        <li>Explanation of how data is used</li>
+                        <li>Information about third-party services</li>
+                        <li>User rights and controls</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 SeaScholar Exam Study. All rights reserved.</p>
+                <p class="footer-tagline">For Maritime Professionals, By Maritime Professionals.</p>
+                <p><i class="fas fa-info-circle"></i> Note: This App is developed by a navigating officer for the maritime community. Your trust is important to us, and we are committed to protecting your privacy while providing valuable services for your maritime career development.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script>
+        // Back to top button functionality
+        const backToTopButton = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.add('show');
+            } else {
+                backToTopButton.classList.remove('show');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
